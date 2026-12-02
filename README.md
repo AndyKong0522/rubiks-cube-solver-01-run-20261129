@@ -1,8 +1,8 @@
 # Rubik's Cube solver — make.fun entry
 
 [![make.fun · rubiks-cube-solver-01-run-20261129](https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
-[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/AndyKong0522/{repo}/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
-[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/AndyKong0522/{repo}/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/AndyKong0522/rubiks-cube-solver-01-run-20261129/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/AndyKong0522/rubiks-cube-solver-01-run-20261129/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
 
 The solver starts with the kit's MIT-licensed Kociemba two-phase search. It searches three cube orientations in both directions, increases the deterministic node budget in stages, and tightens the length bound whenever it finds a shorter solution. It keeps the best sequence, simplifies redundant turns, and verifies that the sequence solves the cube before writing it. The tables are built in memory. Node 22 runs the entry without dependencies or network access.
 
